@@ -1,0 +1,16 @@
+{
+  "name": "sidecar-app",
+  "version": "1.0.0",
+  "description": "node sidecar for sveltekit",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test",
+    "build": "pkg index.js --targets node22-win-x64 --output my-sidecar"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.11.0"
+  }
+}
